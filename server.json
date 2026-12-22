@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "finance.centinel/centinel",
+  "title": "Centinel",
+  "description": "Accounting operations: invoices, ERP books, coding rules, ledger audit and workflows.",
+  "version": "0.23.1",
+  "websiteUrl": "https://os.centinel.finance/docs/mcp",
+  "repository": {
+    "url": "https://github.com/Centinel-Finance/mcp",
+    "source": "github",
+    "id": "1507858956"
+  },
+  "icons": [
+    {
+      "src": "https://os.centinel.finance/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://os.centinel.finance/api/mcp"
+    }
+  ]
+}
